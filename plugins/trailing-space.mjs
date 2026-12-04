@@ -14,5 +14,5 @@ export default function trailingSpaceText(node, parent, state, info) {
     afterNode: siblings[index + 1],
     beforeNode: siblings[index - 1]
   })
-  return safe.replace(/\n/g, ' \n')
+  return safe.replaceAll('\n', ' \n')
 }
