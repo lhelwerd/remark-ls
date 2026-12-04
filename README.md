@@ -1,5 +1,10 @@
 # Remark language server wrapper
 
+[![npm](https://img.shields.io/npm/v/@lhelwerda/remark-ls.svg)](https://www.npmjs.com/package/@lhelwerda/remark-ls)
+[![CI](https://github.com/lhelwerd/remark-ls/actions/workflows/ci.yml/badge.svg)](https://github.com/lhelwerd/remark-ls/actions/workflows/ci.yml)
+[![Coverage](https://coveralls.io/repos/github/lhelwerd/remark-ls/badge.svg?branch=main)](https://coveralls.io/github/lhelwerd/remark-ls?branch=main)
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=lhelwerd_remark-ls&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=lhelwerd_remark-ls)
+
 This is a small package to adjust some internal functionality of 
 [remark-language-server](https://github.com/remarkjs/remark-language-server), 
 specifically how certain configuration files apply to the language server.
