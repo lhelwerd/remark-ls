@@ -22,6 +22,10 @@ test('text that needs escaping is still escaped', async () => {
   assert.equal(await format('a\n\\*b\n'), 'a \n\\*b\n')
 })
 
+test('existing trailing spaces are left alone', async () => {
+  assert.equal(await format('a \nb\n'), 'a \nb\n')
+})
+
 test('hard breaks, code and single-line text are left alone', async () => {
   assert.equal(await format('a\\\nb\n'), 'a\\\nb\n')
   assert.equal(await format('```\na\nb\n```\n'), '```\na\nb\n```\n')
