@@ -91,6 +91,7 @@ jobs:
           --no-git.requireBranch
           --no-git.requireUpstream
           --no-git.requireCleanWorkingDir
+          --no-git.push
           --github.skipChecks
       - name: Determine release version
         id: release
@@ -99,6 +100,7 @@ jobs:
             --no-git.requireBranch \
             --no-git.requireUpstream \
             --no-git.requireCleanWorkingDir \
+            --no-git.push \
             --github.skipChecks)"
           echo "version=${version}" >> "$GITHUB_OUTPUT"
 
